@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101322">
+  <title>Verity 0.6 · Ambient companion</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="state-engine.js" defer></script>
+  <script src="codex-observer.js" defer></script>
+  <script src="journal-observer.js" defer></script>
+  <script src="presentation-projection.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="Verity home">
+        <span class="brand-mark" aria-hidden="true">✧</span>
+        <span><strong>Verity</strong><span class="brand-subtitle">An independent Hypogryph companion</span></span>
+      </a>
+      <div class="header-meta"><span class="local-badge"><span class="status-dot"></span> Local 0.6 preview</span><span class="version">Ambient companion</span></div>
+    </header>
+
+    <main class="main-layout">
+      <aside class="companion-column" aria-label="Verity’s expression">
+        <section class="companion-card">
+          <div class="card-eyebrow"><span>Companion, with character</span><span class="small-star" aria-hidden="true">✦</span></div>
+          <div class="companion-stage">
+            <span id="preview-label" class="preview-label" hidden>Animation preview</span>
+            <div class="stage-orbit orbit-one" aria-hidden="true"></div>
+            <div class="stage-orbit orbit-two" aria-hidden="true"></div>
+            <div class="stage-glow" aria-hidden="true"></div>
+            <div class="sprite-space"><div id="verity-sprite" class="verity-sprite" role="img" aria-label="Verity, a midnight-blue owl-lion with gold eyes and a gold heart"></div></div>
+            <span class="stage-caption">Curiosity opens possibilities.<br>Caution examines where they lead.</span>
+          </div>
+          <section class="motion-controls" aria-label="Motion and expression preview">
+            <div class="motion-toolbar"><div class="motion-buttons"><button type="button" id="motion-play-button" class="button button-secondary button-small">Play</button><button type="button" id="motion-pause-button" class="button button-quiet button-small" disabled>Pause</button></div><p id="motion-status" class="motion-status" role="status" aria-live="polite">Checking motion preference…</p></div>
+            <label for="expression-preview">Expression preview</label>
+            <select id="expression-preview" aria-describedby="motion-help"><option value="follow-state">Follow state</option><option value="idle">Idle / blink</option><option value="look-around">Look around · 16 directions</option><option value="careful-curiosity">Notice, pause, look again</option><option value="wave">Wave</option><option value="jump">Jump</option><option value="success-somersault">Success somersault</option><option value="recon-flight">Reconnaissance flight</option><option value="concern">Concern / deflated</option><option value="waiting">Waiting</option><option value="work">Work</option><option value="review">Review</option><option value="run-right">Run right</option><option value="run-left">Run left</option></select>
+            <p id="motion-help" class="motion-help">Motion respects your system preference by default. Play enables motion for this page.</p>
+            <div class="companion-mode"><button type="button" id="companion-toggle" class="button button-secondary button-small" aria-pressed="true">Companion mode on</button><p id="companion-status" class="motion-status" role="status" aria-live="polite">Companion waiting for Play</p></div>
+            <p class="motion-help companion-explanation">Ambient character uses a page-local clock. It does not indicate machine work or reopen retained ideas.</p>
+          </section>
+          <div class="expression-copy" aria-live="polite" aria-atomic="true">
+            <span id="phase-label" class="eyebrow">Settling</span>
+            <h1 id="state-title">Getting acquainted</h1>
+            <p id="state-explanation">Verity is ready to explore a question with you.</p>
+            <div class="source-line"><span class="source-dot" aria-hidden="true"></span><span id="source-label">No automatic connection</span></div>
+          </div>
+          <div id="boundary-notice" class="boundary-notice" hidden></div>
+          <div class="artwork-note"><span id="coverage-label" class="coverage-badge">Artwork: partial</span><p id="coverage-note">Existing poses illustrate this prototype. They do not establish a reasoning capability.</p></div>
+        </section>
+        <section class="principle-card"><span class="eyebrow">Balance held</span><p>Remembered experience can shape her manner. It cannot establish that a new operation succeeded.</p></section>
+      </aside>
+
+      <div class="workspace-column">
+        <div class="workspace-heading"><div><span class="eyebrow">A space for careful exploration</span><h2>Follow a possibility.</h2><p>Give curiosity room. Keep the evidence in view.</p></div><button type="button" id="settle-button" class="button button-secondary">Let Verity settle</button></div>
+        <div class="connection-note"><span class="note-icon" aria-hidden="true">i</span><p><strong>You supply the observations.</strong> This page has no direct AI or private host connection. Optional Codex observations are read from an operator-selected inbox. Record an observation, paste chat analysis, or choose a work or flight demonstration.</p></div>
+
+        <section class="panel-card" aria-label="Codex observation attachment">
+          <h3>Codex observation attachment</h3>
+          <p>Import a legacy local snapshot or explicitly watch a selected journal directory and select a session. Reports are unverified observations, not current status or authority. They never change evidence or memory. Watched reports expire after 15 seconds.</p>
+          <label for="codex-observation-file">Observation JSON (maximum 4 KiB)</label>
+          <input id="codex-observation-file" type="file" accept=".json,application/json">
+          <button id="codex-observation-watch" type="button" class="button button-secondary">Watch local inbox (read only)</button>
+          <label for="codex-session-select">Watched session (explicit selection)</label>
+          <select id="codex-session-select" disabled><option value="">Choose a session…</option></select>
+          <button id="codex-observation-clear" type="button" class="button button-secondary">Detach observation</button>
+          <p id="codex-observation-status" role="status">Detached. No live connection.</p>
+        </section>
+        <div class="workspace-toolbar">
+          <div class="scenario-controls"><label class="sr-only" for="scenario-select">Choose a demonstration</label><select id="scenario-select"><option value="">Choose a demonstration…</option></select><button type="button" id="scenario-button" class="button button-secondary">Try it</button></div>
+          <button type="button" id="new-session-button" class="button button-quiet">New session</button>
+        </div>
+        <section id="scenario-description" class="scenario-description" hidden><span class="eyebrow">Demonstration, not an observed result</span><h3 id="scenario-title"></h3><p id="scenario-copy"></p><p id="scenario-expected" class="scenario-expected"></p></section>
+
+        <nav class="tabs" role="tablist" aria-label="Companion workspace"><button type="button" class="tab active" id="tab-explore" role="tab" aria-selected="true" aria-controls="panel-explore" data-tab="explore">Explore</button><button type="button" class="tab" id="tab-possibilities" role="tab" aria-selected="false" aria-controls="panel-possibilities" data-tab="possibilities" tabindex="-1">Possibilities <span id="candidate-count" class="tab-count">0</span></button><button type="button" class="tab" id="tab-history" role="tab" aria-selected="false" aria-controls="panel-history" data-tab="history" tabindex="-1">History &amp; help</button></nav>
+
+        <section id="panel-explore" class="tab-panel" role="tabpanel" aria-labelledby="tab-explore">
+          <form id="context-form" class="panel-card">
+            <div class="section-heading"><div><span class="eyebrow">The thread of inquiry</span><h3>What are we exploring?</h3></div></div>
+            <label for="question-input">Question</label><textarea id="question-input" rows="2" placeholder="What question or unexpected connection has your attention?" maxlength="2000"></textarea>
+            <div class="form-row context-row"><div class="field"><label for="scope-input">Scope <span class="optional">— a short name for this activity</span></label><input id="scope-input" type="text" required placeholder="For example: garden layout" maxlength="160"></div><button type="submit" class="button button-primary">Set question</button></div>
+          </form>
+
+          <section class="panel-card influences-card" aria-labelledby="influence-heading">
+            <div class="section-heading"><div><span class="eyebrow">Independent influences</span><h3 id="influence-heading">Curious and cautious</h3></div><span class="outline-chip">Both can be high</span></div>
+            <p class="section-description">Influence changes the expression, not what the evidence establishes. Curiosity and caution each use the stronger applicable session or persistent level; they are not added together.</p>
+            <div class="influence-spans"><div class="influence-span"><h4>This session <span>Immediate context</span></h4><div id="session-influences"></div></div><div class="influence-span"><h4>Across sessions <span>Carried in saved memory</span></h4><div id="persistent-influences"></div></div></div>
+            <div class="effective-line"><span>Current expressive influence</span><span id="effective-influences">Curiosity — · Caution —</span></div>
+          </section>
+
+          <form id="event-form" class="panel-card">
+            <div class="section-heading"><div><span class="eyebrow">Make the source visible</span><h3>Record an observation</h3></div></div>
+            <div class="form-row"><div class="field"><label for="event-kind">What happened?</label><select id="event-kind"><option value="reasoning">Reasoning or examination</option><option value="success">Success reported</option><option value="failure">Failure reported</option><option value="hardwall">Boundary reported</option><option value="clearance">Clearance reported</option><option value="no-new-evidence">No new evidence</option><option value="defer">Inquiry deferred</option><option value="idle">Ambient / idle</option></select></div><div class="field"><label for="event-origin">Source</label><select id="event-origin"><option value="user-report">Your report</option><option value="chat-analysis">Analysis supplied from this chat</option><option value="demonstration">Demonstration</option></select></div></div>
+            <label for="event-text">Observation or pasted analysis</label><textarea id="event-text" rows="4" required maxlength="2000" placeholder="Describe the observation and what it actually establishes. A reported success stays tied to this activity."></textarea>
+            <div class="form-row"><div class="field"><label for="event-scope">Activity scope</label><input id="event-scope" type="text" maxlength="160" placeholder="Uses the current scope when left empty"></div><div class="field"><label for="event-evidence">Evidence references <span class="optional">— optional</span></label><input id="event-evidence" type="text" maxlength="1000" placeholder="Names or references, separated by commas"></div></div>
+            <div class="form-footer"><p class="field-help">Up to 20,000 characters per entry, recorded as supplied. This page does not verify an observation or perform the activity.</p><button type="submit" class="button button-primary">Record observation</button></div>
+          </form>
+        </section>
+
+        <section id="panel-possibilities" class="tab-panel" role="tabpanel" aria-labelledby="tab-possibilities" hidden>
+          <form id="candidate-form" class="panel-card">
+            <div class="section-heading"><div><span class="eyebrow">Room for another interpretation</span><h3>Keep a possibility in view</h3></div></div>
+            <label for="candidate-idea">Possibility</label><textarea id="candidate-idea" rows="3" required maxlength="2000" placeholder="What else might explain this, or what other approach might help?"></textarea>
+            <div class="form-row"><div class="field"><label for="candidate-status">Evidence assessment</label><select id="candidate-status"><option value="unsupported">Unsupported / not yet established</option><option value="supported">Supported as assessed</option><option value="contradicted">Contradicted as assessed</option></select></div><div class="field"><label for="candidate-disposition">Handling</label><select id="candidate-disposition"><option value="active">Active</option><option value="deferred">Deferred</option><option value="blocked">Blocked</option><option value="irrelevant">Not relevant to this question</option><option value="superseded">Superseded</option></select></div></div>
+            <label for="candidate-reason">Reason for this assessment</label><textarea id="candidate-reason" rows="2" required maxlength="2000" placeholder="What supports the assessment? What is missing, contradicted, or outside the current scope?"></textarea>
+            <div class="form-row"><div class="field"><label for="candidate-origin">Source</label><select id="candidate-origin"><option value="user-report">Your report</option><option value="chat-analysis">Analysis supplied from this chat</option><option value="demonstration">Demonstration</option></select></div><div class="field"><label for="candidate-evidence">Evidence references <span class="optional">— optional</span></label><input id="candidate-evidence" type="text" maxlength="1000" placeholder="Separated by commas"></div></div>
+            <div class="form-footer"><p class="field-help">“Deferred” describes handling. It does not mean that an idea is false.</p><button type="submit" class="button button-primary">Add possibility</button></div>
+          </form>
+          <div class="list-heading"><h3>Possibilities in view</h3><span id="retained-count" class="muted"></span></div>
+          <div id="candidate-list" class="candidate-list"></div>
+        </section>
+
+        <section id="panel-history" class="tab-panel" role="tabpanel" aria-labelledby="tab-history" hidden>
+          <section class="panel-card"><div class="section-heading"><div><span class="eyebrow">What was supplied</span><h3>Observation history</h3></div></div><div id="event-list" class="event-list"></div></section>
+          <section class="panel-card help-card"><span class="eyebrow">A few useful distinctions</span><h3>Character, evidence, and memory</h3><dl><dt>Curiosity and caution cooperate.</dt><dd>High influence in both means careful exploration. They do not cancel into inactivity.</dd><dt>A possibility is not an outcome.</dt><dd>Unsupported, supported, and contradicted describe an assessment of evidence. Active, deferred, blocked, irrelevant, and superseded describe how the idea is being handled.</dd><dt>Revisiting needs a meaningful reason.</dt><dd>New evidence, a changed assumption, a new comparison, a changed question, or a scope change can bring an idea back. Revisiting does not automatically establish it.</dd><dt>The source remains visible.</dt><dd>Demonstrations, your reports, and pasted chat analysis retain their labels. This page neither connects to AI automatically nor verifies reported machine events.</dd><dt>Each flight has a purpose.</dt><dd>A success somersault acknowledges a supplied report. The reconnaissance flight is a demonstration. Both are also available in Expression preview.</dd><dt>Memory travels in a file.</dt><dd>Save memory to retain it across sessions, then open that file later. There is no automatic browser storage. New session keeps the persistent memory managed by the model.</dd><dt>Boundary clearance stays explicit.</dt><dd>Familiarity, optimism, time, or another activity’s success cannot clear a boundary. This page records supplied claims; it does not grant operational permission.</dd></dl></section>
+          <section class="panel-card"><span class="eyebrow">Changes within this page</span><h3>Activity record</h3><div id="audit-list" class="audit-list"></div></section>
+        </section>
+
+        <footer class="memory-bar"><div><span id="memory-status" class="memory-status"><span class="status-dot"></span> Not saved automatically</span><p id="memory-note">Save memory when you want to keep this session.</p></div><div class="memory-actions"><button type="button" id="import-button" class="button button-quiet">Open memory</button><button type="button" id="export-button" class="button button-secondary">Save memory</button><input id="import-input" class="sr-only" type="file" accept=".json,application/json" tabindex="-1"></div></footer>
+      </div>
+    </main>
+    <footer class="app-footer"><span>Verity · Development prototype 0.6.1</span><span>Local, explicit, and open to revision.</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript-note">Enable JavaScript to use this local prototype. No connection to AI or another service is made.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/inbox/*
+!/inbox/README.txt
+/archive/
+/receipts/
+/witness-store/
+verity-memory-*.json

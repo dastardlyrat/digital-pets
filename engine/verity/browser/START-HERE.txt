@@ -1,0 +1,1 @@
+Open index.html in a compatible desktop browser. Legacy manual observation import accepts v1 snapshots. Watch local inbox reads v2 journal.json only; choose a session explicitly. Reports expire after 15 seconds. Detach to stop. See parent START-HERE.md. Native pet unchanged; no live hooks installed.

@@ -1,0 +1,29 @@
+# Observation-only contract
+Default deny. Collector accepts allowlisted lifecycle event name and a bounded session identifier, discards other fields, hashes identifier and writes a bounded snapshot to an explicitly configured local destination. The timestamp is receipt time, not trusted event time. Destination must be an existing operator-owned directory, not a shared or attacker-writable directory; no strong filesystem sandbox or producer authentication is implemented. No prompt, transcript, cwd, tool arguments, output, credentials, approval, command execution request or arbitrary paths are forwarded to the renderer. Hook runs a reviewed script only; empty stdout and exit zero do not confer authority or alter host approval. Failure to observe is unknown, not success or clearance. Observer uses existing OS user permissions; not a security enforcement boundary. Renderer accepts only five exact fields and known events, has read-only file selection, and cannot dispatch work. No networking. Manual import is historical; watch expires stale events. Protected, held, manual, acknowledgment and demonstration modes take precedence. Existing core remains unchanged, including its legacy null usage. No native Codex or dot modification. Distribution here means a local componentized kit, not public publication or machine-to-machine deployment.
+
+## 0.6.1 amendment
+The v2 normalized envelope and local journal replace the v1 watched snapshot, not the original core or legacy manual import. Explicit single-session selection is mandatory. Accepted journal history is bounded, ordered by local acceptance, and partitioned logically; the browser can read all pseudonymous session metadata in the selected file, so this is not confidentiality isolation. Producer authentication, durable delivery, hostile-directory defense, persistent anti-rollback and duplicate-host-event identification remain unimplemented. Raw producer JSON rejects duplicate keys; browser JSON.parse does not preserve duplicate-key evidence. On reset, rollback or changed accepted history, detach; malformed or missing data clears the expression. No automatic lock repair or rotation. Only existing four hooks are templated and none installed. No observation may grant authority, change memory/evidence, initiate activity, or clear boundaries.
+
+## 0.6.2 amendment
+The presentation projection exposes pose and provenance class only; the application controller and audit display still share the same browser process and journal access. It is not a security isolation boundary. Audit summary and copy are operator-invoked, acquire the existing lock and never overwrite or rotate the journal. No host installation or privileges granted. Development stopped at administrator-enforced browser navigation denial; no bypass attempted. Target host testing and producer trust decisions remain open.
+
+## 0.6.4 amendment
+Strict journal wire validation now also applies to Python writer and audit. Rejected on-disk bytes are preserved. Direct parent symlink/nonregular file rejection does not imply complete ancestor or race defense. Browser policy and hook gate unchanged.
+
+## 0.6.5 amendment
+Local receipt outcomes are diagnostic only, never permission, evidence of task success, or proof of host completeness. Unobserved activity and uncertain commit are not equated with failure or inactivity. Receipt diagnostics use fixed vocabulary and omit source metadata; no new persistent storage or live hook configuration. Reader health is separate from producer outcomes. No browser policy changes.
+
+## Local receipt identity (0.6.6)
+Receipt reconciliation is read-only and operator-scoped. Random local identifiers are not host identities or authority. Record matching never authenticates origin or establishes complete delivery. No automatic deduplication, replay, second journal, retention change or source schema expansion. Existing browser policy and live-host gates remain in force.
+
+## 0.6.7 recovery boundary
+The recovery capsule is an explicit offline preservation operation, not a live ledger or authorization source. Capture writes only a newly selected output; no overwrite, deletion, repair, replay or lock removal. Verify is read-only. Snapshot freshness, provenance and host delivery remain unknown/unverified; replay authority denied. Private storage and operator-managed retention are required. Uncertain attempts remain unresolved absent a trusted persisted linkage.
+
+## Idempotency (0.6.8)
+Repeating the same explicitly identified operation must not cause another committed effect. Changed contents or role reuse under existing identity fail closed. Matching payload alone does not imply matching event. Scope: intact retained journal epoch, not host-wide exactly-once delivery. No automatic replay or migration. Native pet, host hooks and browser policy unchanged.
+
+### 0.6.9 checkpoint boundary
+Retain stable operation identity; never infer event identity from payload. A guarded append compares a selected externally pinned checkpoint under the journal writer lock. A matching prefix does not prove freshness, source authenticity, or global exactly-once delivery. No automatic replay, checkpoint rotation, overwrite or pin replacement. Older checkpoints cannot protect later effects. External pin custody and monotonic witness remain outside runtime authority.
+
+### 0.6.10 independent witness boundary
+The witness module may read explicitly selected pinned artifacts and exclusively preserve witness entries. It cannot submit, authorize, repair, replay or modify live journal contents. It requires a separately held latest-head pin and a private directory. Pending is not noncommit. A witnessed snapshot is consistency evidence, not host authenticity. Witness participation is not enforced by the journal runtime. No physical isolation or cross-media atomicity claim. See `contracts/witness-v1.md`.

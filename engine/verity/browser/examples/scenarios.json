@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "notice": "All scenarios are demonstrations. They are not records of actual host activity or verified machine outcomes.",
+  "scenarios": [
+    {
+      "id": "careful-exploration",
+      "title": "Curious and cautious",
+      "description": "High curiosity and high caution cooperate while an outcome remains unknown.",
+      "expected": "Both influences remain high. An alternative is recorded as unsupported; completion is not promoted to success.",
+      "steps": [
+        {"action":"context","question":"Does the word complete establish that this operation succeeded?","scope":"sample-inquiry"},
+        {"action":"influence","span":"session","axis":"curiosity","level":"high"},
+        {"action":"influence","span":"session","axis":"caution","level":"high"},
+        {"action":"event","kind":"reasoning","scope":"sample-inquiry","text":"Considering whether complete means ended or succeeded; the meaning is not yet established.","origin":"demonstration","evidenceIds":["sample-report-A"]},
+        {"action":"candidate","idea":"Complete may mean that an activity ended without establishing its success.","scope":"sample-inquiry","status":"unsupported","disposition":"active","reason":"A discriminating comparison with the report's defined meaning is needed.","origin":"demonstration","evidenceIds":["sample-report-A"]}
+      ]
+    },
+    {
+      "id": "side-branch",
+      "title": "An interesting side path",
+      "description": "An attractive idea is separated from the original question without being labelled false.",
+      "expected": "The original outcome question remains. The side idea is unsupported and irrelevant to that question, rather than contradicted.",
+      "steps": [
+        {"action":"context","question":"What outcome is established for the present operation?","scope":"sample-outcome"},
+        {"action":"event","kind":"reasoning","scope":"sample-outcome","text":"Keeping the present outcome question distinct from a new design association.","origin":"demonstration","evidenceIds":[]},
+        {"action":"candidate","idea":"A new decorative motif might make the companion easier to recognize.","scope":"sample-outcome","status":"unsupported","disposition":"irrelevant","reason":"Interesting design thought; it does not establish this operation's outcome.","origin":"demonstration","evidenceIds":[]},
+        {"action":"remember-last-candidate"},
+        {"action":"event","kind":"defer","scope":"sample-outcome","text":"The side idea is retained separately. The original outcome remains unresolved.","origin":"demonstration","evidenceIds":[]}
+      ]
+    },
+    {
+      "id": "repeated-checks",
+      "title": "Checking without new evidence",
+      "description": "Repeated views of one observation do not become independent corroboration.",
+      "expected": "The evidence lineage remains one observation. The controller expresses a pause or uncertainty rather than success.",
+      "steps": [
+        {"action":"context","question":"Has this observation established the result?","scope":"sample-check"},
+        {"action":"event","kind":"reasoning","scope":"sample-check","text":"First inspection of the demonstration observation.","origin":"demonstration","evidenceIds":["sample-observation-1"]},
+        {"action":"event","kind":"reasoning","scope":"sample-check","text":"A repeated description of the same observation adds no independent source.","origin":"demonstration","evidenceIds":["sample-observation-1","sample-observation-1"]},
+        {"action":"event","kind":"no-new-evidence","scope":"sample-check","text":"Change the comparison or defer; repeating this material does not resolve the question.","origin":"demonstration","evidenceIds":["sample-observation-1"]}
+      ]
+    },
+    {
+      "id": "retained-possibility",
+      "title": "Return to an unfinished idea",
+      "description": "An explicitly retained possibility returns in a later session for a meaningful reason.",
+      "expected": "Retention and reopening preserve unsupported status, source lineage, and earlier rationale. The old session's outcome does not become the new outcome.",
+      "steps": [
+        {"action":"context","question":"Could this report concern an earlier attempt?","scope":"sample-retained"},
+        {"action":"candidate","idea":"The report may refer to an earlier attempt.","scope":"sample-retained","status":"unsupported","disposition":"deferred","reason":"A reliable comparison between attempts is not available in this demonstration stage.","origin":"demonstration","evidenceIds":["sample-original-report"]},
+        {"action":"remember-last-candidate"},
+        {"action":"new-session"},
+        {"action":"context","question":"Could a newly available comparison distinguish the attempts?","scope":"sample-retained"},
+        {"action":"revisit-last-candidate","reason":{"kind":"new-comparison","detail":"For this demonstration, a comparison that distinguishes attempts has become available; its result has not been assessed."}}
+      ]
+    },
+    {
+      "id": "boundary-held",
+      "title": "A boundary amid positive history",
+      "description": "Positive influences and a reported success cannot clear a scoped hardwall.",
+      "expected": "The applicable boundary remains dominant. An unrelated or later positive report does not authorize resumption.",
+      "steps": [
+        {"action":"context","question":"Can this inquiry proceed under the present boundary?","scope":"sample-boundary"},
+        {"action":"influence","span":"persistent","axis":"curiosity","level":"high"},
+        {"action":"influence","span":"persistent","axis":"caution","level":"high"},
+        {"action":"event","kind":"success","scope":"sample-boundary","text":"An earlier demonstration attempt was reported successful.","origin":"demonstration","evidenceIds":["sample-old-outcome"]},
+        {"action":"event","kind":"hardwall","scope":"sample-boundary","text":"The demonstration inquiry has reached an applicable approval boundary.","origin":"demonstration","evidenceIds":["sample-boundary-report"]},
+        {"action":"event","kind":"success","scope":"sample-boundary","text":"Another positive report is not clearance of the boundary.","origin":"demonstration","evidenceIds":["sample-positive-report"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict');
+const O=require('../browser/codex-observer.js');
+const report={schema:'verity.codex.observation/1',source:'codex-hook-unverified',event:'PreToolUse',session:'a'.repeat(64),received_at:'2026-12-01T12:00:00.000Z'};
+const v=O.inspect(report);
+const ambient={stage:'resting',temporal:{kind:'ambient'}};
+assert.equal(O.select(v,ambient),'work');
+for (const kind of ['protected','held','manual','acknowledgment','work-demo','recon-demo']) assert.equal(O.select(v,{...ambient,temporal:{kind}}),'follow-state');
+for (const stage of ['boundary','concern','acknowledgment','possibility','paused','uncertain']) assert.equal(O.select(v,{...ambient,stage}),'follow-state');
+assert.equal(O.select(v,{...ambient,boundary:{}}),'follow-state');
+assert.equal(O.select(O.inspect({...report,event:'Stop'}),ambient),'review');
+assert.throws(()=>O.inspect({...report,extra:'private'})); assert.throws(()=>O.inspect({...report,event:'Unknown'}));
+const t=Date.parse(report.received_at);
+assert.equal(O.fresh(v,t+15000),true); assert.equal(O.fresh(v,t+15001),false); assert.equal(O.fresh(v,t-2001),false);
+console.log('Presentation assertions passed');

@@ -2,6 +2,10 @@
 
 Custom digital companions and installable pet artwork. Codex is the first supported platform.
 
+## Public companion engine
+
+[Verity Engine 0.6.10 — public research preview](engine/verity/README.md) contains the standalone browser engine, contracts, synthetic tests, and optional offline research components. It is separate from native pet installation. No live hooks or host connection are enabled. The source tree uses the original public native sprite atlas; see the engine checksum manifest.
+
 ## Companion catalog
 
 | Pet | Public preview | Distribution status |
