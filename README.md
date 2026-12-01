@@ -7,7 +7,7 @@ Custom digital companions and installable pet artwork. Codex is the first suppor
 | Pet | Public preview | Distribution status |
 | --- | --- | --- |
 | Quill | [Simurgh](https://dastardlyrat.github.io/pets/codex-pets/quill/) | Native package pending |
-| Verity | [Hypogryph](https://dastardlyrat.github.io/pets/codex-pets/verity/) | Native package prepared; upload pending |
+| Verity | [Hypogryph](https://dastardlyrat.github.io/pets/codex-pets/verity/) | Manifest published; atlas upload pending |
 
 See [installation](INSTALL.md), the [machine-readable catalog](CATALOG.json), and the [package contract](contracts/pet-package.md).
 

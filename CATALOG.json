@@ -9,18 +9,25 @@
       "display_name": "Quill",
       "platform": "codex",
       "preview": "https://dastardlyrat.github.io/pets/codex-pets/quill/",
-      "distribution_status": "package-pending"
+      "distribution_status": "package-pending",
+      "public_atlas_source": "https://github.com/dastardlyrat/dastardlyrat.github.io/blob/1cac4638f02a5d973a616cb7b2b69b1c6e72aa35/pets/codex-pets/quill/assets/quill-spritesheet.png"
     },
     {
       "id": "verity",
       "display_name": "Verity",
       "platform": "codex",
       "preview": "https://dastardlyrat.github.io/pets/codex-pets/verity/",
-      "distribution_status": "prepared-upload-pending",
+      "distribution_status": "manifest-published-atlas-pending",
       "staged_artifact": {
         "filename": "verity-codex-pet.zip",
         "sha256": "27379456923859f85992015777c917440850535504390091ccd24fd71851bafa",
         "bytes": 3368412
+      },
+      "manifest_path": "codex/verity/pet.json",
+      "expected_atlas": {
+        "path": "codex/verity/spritesheet.webp",
+        "sha256": "f808554d39e28f9297fcbcda7ebf495b65ac17a7ac6026c1586ff7fba46ffc80",
+        "bytes": 3370562
       }
     }
   ]
