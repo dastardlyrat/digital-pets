@@ -1,0 +1,27 @@
+{
+  "schema": "digital-pets.catalog/1",
+  "platforms": [
+    "codex"
+  ],
+  "pets": [
+    {
+      "id": "quill",
+      "display_name": "Quill",
+      "platform": "codex",
+      "preview": "https://dastardlyrat.github.io/pets/codex-pets/quill/",
+      "distribution_status": "package-pending"
+    },
+    {
+      "id": "verity",
+      "display_name": "Verity",
+      "platform": "codex",
+      "preview": "https://dastardlyrat.github.io/pets/codex-pets/verity/",
+      "distribution_status": "prepared-upload-pending",
+      "staged_artifact": {
+        "filename": "verity-codex-pet.zip",
+        "sha256": "27379456923859f85992015777c917440850535504390091ccd24fd71851bafa",
+        "bytes": 3368412
+      }
+    }
+  ]
+}
