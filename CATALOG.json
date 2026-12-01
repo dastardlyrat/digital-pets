@@ -29,6 +29,36 @@
         "sha256": "f808554d39e28f9297fcbcda7ebf495b65ac17a7ac6026c1586ff7fba46ffc80",
         "bytes": 3370562
       }
+    },
+    {
+      "id": "nethyr",
+      "display_name": "Nethyr",
+      "platform": "codex",
+      "version": "0.8.0",
+      "preview": "https://dastardlyrat.github.io/pets/codex-pets/nethyr/",
+      "distribution_status": "public-artwork-candidate",
+      "production_gate": "held",
+      "native_host_playback": "not-tested",
+      "variants": [
+        {
+          "id": "primary",
+          "manifest_path": "codex/nethyr/primary/pet.json",
+          "atlas_path": "codex/nethyr/primary/spritesheet.webp",
+          "width": 1536,
+          "height": 1872,
+          "frames": 57,
+          "sha256": "5c798246f9666d1ad0478223fa960237db1062f663f41603d459c65401488571"
+        },
+        {
+          "id": "legacy-v2",
+          "manifest_path": "codex/nethyr/legacy-v2/pet.json",
+          "atlas_path": "codex/nethyr/legacy-v2/spritesheet.webp",
+          "width": 1536,
+          "height": 2288,
+          "frames": 73,
+          "sha256": "884e96113fbedbeaee295299d948454f1c01aac25663bd23b5846e6846314a7d"
+        }
+      ]
     }
   ]
 }

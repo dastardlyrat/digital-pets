@@ -1,0 +1,287 @@
+[
+  {
+    "row": 0,
+    "column": 0,
+    "source": "v0.2 native 0:0"
+  },
+  {
+    "row": 0,
+    "column": 1,
+    "source": "v0.2 native 0:1"
+  },
+  {
+    "row": 0,
+    "column": 2,
+    "source": "v0.2 native 0:2"
+  },
+  {
+    "row": 0,
+    "column": 3,
+    "source": "v0.2 native 0:3"
+  },
+  {
+    "row": 0,
+    "column": 4,
+    "source": "v0.2 native 0:4"
+  },
+  {
+    "row": 0,
+    "column": 5,
+    "source": "v0.2 native 0:5"
+  },
+  {
+    "row": 1,
+    "column": 0,
+    "source": "v0.2 native 1:0"
+  },
+  {
+    "row": 1,
+    "column": 1,
+    "source": "v0.2 native 1:1"
+  },
+  {
+    "row": 1,
+    "column": 2,
+    "source": "v0.2 native 1:2"
+  },
+  {
+    "row": 1,
+    "column": 3,
+    "source": "v0.2 native 1:3"
+  },
+  {
+    "row": 1,
+    "column": 4,
+    "source": "v0.2 native 1:4"
+  },
+  {
+    "row": 1,
+    "column": 5,
+    "source": "v0.2 native 1:5"
+  },
+  {
+    "row": 1,
+    "column": 6,
+    "source": "v0.2 native 1:6"
+  },
+  {
+    "row": 1,
+    "column": 7,
+    "source": "v0.2 native 1:7"
+  },
+  {
+    "row": 2,
+    "column": 0,
+    "source": "v0.2 native 2:0"
+  },
+  {
+    "row": 2,
+    "column": 1,
+    "source": "v0.2 native 2:1"
+  },
+  {
+    "row": 2,
+    "column": 2,
+    "source": "v0.2 native 2:2"
+  },
+  {
+    "row": 2,
+    "column": 3,
+    "source": "v0.2 native 2:3"
+  },
+  {
+    "row": 2,
+    "column": 4,
+    "source": "v0.2 native 2:4"
+  },
+  {
+    "row": 2,
+    "column": 5,
+    "source": "v0.2 native 2:5"
+  },
+  {
+    "row": 2,
+    "column": 6,
+    "source": "v0.2 native 2:6"
+  },
+  {
+    "row": 2,
+    "column": 7,
+    "source": "v0.2 native 2:7"
+  },
+  {
+    "row": 3,
+    "column": 0,
+    "source": "v0.2 native 3:0"
+  },
+  {
+    "row": 3,
+    "column": 1,
+    "source": "v0.2 native 3:1"
+  },
+  {
+    "row": 3,
+    "column": 2,
+    "source": "v0.2 native 3:2"
+  },
+  {
+    "row": 3,
+    "column": 3,
+    "source": "v0.2 native 3:3"
+  },
+  {
+    "row": 4,
+    "column": 0,
+    "source": "v0.7 play 3 (isolated character, vertical offset 0)"
+  },
+  {
+    "row": 4,
+    "column": 1,
+    "source": "v0.7 play 5 (isolated character, vertical offset 18)"
+  },
+  {
+    "row": 4,
+    "column": 2,
+    "source": "v0.7 play 6 (isolated character, vertical offset 35)"
+  },
+  {
+    "row": 4,
+    "column": 3,
+    "source": "v0.7 play 7 (isolated character, vertical offset 0)"
+  },
+  {
+    "row": 4,
+    "column": 4,
+    "source": "v0.7 play 11 (isolated character, vertical offset 0)"
+  },
+  {
+    "row": 5,
+    "column": 0,
+    "source": "v0.2 native 5:0"
+  },
+  {
+    "row": 5,
+    "column": 1,
+    "source": "v0.2 native 5:1"
+  },
+  {
+    "row": 5,
+    "column": 2,
+    "source": "v0.2 native 5:2"
+  },
+  {
+    "row": 5,
+    "column": 3,
+    "source": "v0.2 native 5:1"
+  },
+  {
+    "row": 5,
+    "column": 4,
+    "source": "v0.2 native 5:2"
+  },
+  {
+    "row": 5,
+    "column": 5,
+    "source": "v0.2 native 5:1"
+  },
+  {
+    "row": 5,
+    "column": 6,
+    "source": "v0.2 native 5:6"
+  },
+  {
+    "row": 5,
+    "column": 7,
+    "source": "v0.2 native 5:7"
+  },
+  {
+    "row": 6,
+    "column": 0,
+    "source": "v0.2 native 6:0"
+  },
+  {
+    "row": 6,
+    "column": 1,
+    "source": "v0.2 native 6:1"
+  },
+  {
+    "row": 6,
+    "column": 2,
+    "source": "v0.2 native 6:2"
+  },
+  {
+    "row": 6,
+    "column": 3,
+    "source": "v0.2 native 6:3"
+  },
+  {
+    "row": 6,
+    "column": 4,
+    "source": "v0.2 native 6:4"
+  },
+  {
+    "row": 6,
+    "column": 5,
+    "source": "v0.2 native 6:5"
+  },
+  {
+    "row": 7,
+    "column": 0,
+    "source": "v0.2 native 0:0 (alpha cleanup)"
+  },
+  {
+    "row": 7,
+    "column": 1,
+    "source": "v0.2 native 5:2 (alpha cleanup)"
+  },
+  {
+    "row": 7,
+    "column": 2,
+    "source": "v0.2 native 4:0 (alpha cleanup)"
+  },
+  {
+    "row": 7,
+    "column": 3,
+    "source": "v0.2 native 5:2 (alpha cleanup)"
+  },
+  {
+    "row": 7,
+    "column": 4,
+    "source": "v0.2 native 0:2 (alpha cleanup)"
+  },
+  {
+    "row": 7,
+    "column": 5,
+    "source": "v0.2 native 0:0 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 0,
+    "source": "v0.2 native 0:0 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 1,
+    "source": "v0.2 native 0:2 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 2,
+    "source": "v0.2 native 0:3 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 3,
+    "source": "v0.2 native 6:4 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 4,
+    "source": "v0.2 native 0:2 (alpha cleanup)"
+  },
+  {
+    "row": 8,
+    "column": 5,
+    "source": "v0.2 native 0:0 (alpha cleanup)"
+  }
+]

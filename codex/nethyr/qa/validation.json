@@ -1,0 +1,144 @@
+{
+  "current": {
+    "size": [
+      1536,
+      1872
+    ],
+    "errors": [],
+    "rows": [
+      {
+        "row": 0,
+        "state": "idle",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 1,
+        "state": "running-right",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 2,
+        "state": "running-left",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 3,
+        "state": "waving",
+        "frames": 4,
+        "distinct": 4
+      },
+      {
+        "row": 4,
+        "state": "jumping",
+        "frames": 5,
+        "distinct": 5
+      },
+      {
+        "row": 5,
+        "state": "failed",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 6,
+        "state": "waiting",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 7,
+        "state": "running",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 8,
+        "state": "review",
+        "frames": 6,
+        "distinct": 6
+      }
+    ],
+    "populated": 57,
+    "structural_pass": true
+  },
+  "legacy": {
+    "size": [
+      1536,
+      2288
+    ],
+    "errors": [],
+    "rows": [
+      {
+        "row": 0,
+        "state": "idle",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 1,
+        "state": "running-right",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 2,
+        "state": "running-left",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 3,
+        "state": "waving",
+        "frames": 4,
+        "distinct": 4
+      },
+      {
+        "row": 4,
+        "state": "jumping",
+        "frames": 5,
+        "distinct": 5
+      },
+      {
+        "row": 5,
+        "state": "failed",
+        "frames": 8,
+        "distinct": 6
+      },
+      {
+        "row": 6,
+        "state": "waiting",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 7,
+        "state": "running",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 8,
+        "state": "review",
+        "frames": 6,
+        "distinct": 6
+      },
+      {
+        "row": 9,
+        "state": "look-study-1",
+        "frames": 8,
+        "distinct": 8
+      },
+      {
+        "row": 10,
+        "state": "look-study-2",
+        "frames": 8,
+        "distinct": 7
+      }
+    ],
+    "populated": 73,
+    "structural_pass": true
+  }
+}
