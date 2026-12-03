@@ -1,5 +1,7 @@
 # Verity
 
-Native Codex pet source staging. The original manifest is present. The original `spritesheet.webp` (3,370,562 bytes) must still be uploaded to this directory. Verify both files against `SHA256SUMS.txt` before packaging. The checksum for the absent atlas describes the expected original source, not a verified repository file.
+This directory contains the [original manifest](pet.json) and the [Verity sprite atlas](verity-spritesheet.webp), staged as source assets. The atlas is 3,370,562 bytes. Both files match the recorded SHA-256 digests in [SHA256SUMS.txt](SHA256SUMS.txt).
 
-Do not package the private runtime or this documentation as native pet assets. No complete native package is published yet.
+The manifest names the atlas `spritesheet.webp`; this checkout stores those same bytes as `verity-spritesheet.webp`. If separately preparing a native package, put a copy under the manifest's expected name in the package. Leave the staged source files unchanged.
+
+Source staging only. This directory is not an installable native package, and the checksum match establishes byte identity, not host playback. Keep private runtime files and this README out of the asset package.
